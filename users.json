@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Durga Shahi",
+        "email": "durgashahi623@gmail.com",
+        "password": "$2y$10$I.L85qdQOHXnz4kf6K8sbO4dprIWbc9pWffckpXYCbqRagGd2VIL2"
+    },
+    {
+        "name": "Alice",
+        "email": "abcdefgh@gmail.com",
+        "password": "$2y$10$s.12aFz4VxL5a1a.m48Hy.Pte5UzJsdEQ1kbVra1.jsQVYh2jSCPK"
+    },
+    {
+        "name": "Bobby",
+        "email": "bobby123@gmail.com",
+        "password": "$2y$10$Xq1Q4Iprjla9j240TLfV3eKn6oAxOeUBXxLrgPV6saY3GmY21.YzW"
+    }
+]
